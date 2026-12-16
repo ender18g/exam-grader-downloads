@@ -16,6 +16,6 @@ Each new installation starts with an empty workspace. Your exams, students, and 
 
 Use **File → Show Data Folder** to find your data. For a backup, finish saving, quit the app, and copy the entire folder somewhere safe. Restore backups to the same location while the app is closed.
 
-These builds do not have publisher certificates or Apple notarization, so operating-system security prompts may appear. Managed computers may require IT approval. The Apple Silicon build passed the complete grading UI test; Intel Mac and Windows builds still need native-platform testing.
+These builds do not have publisher certificates or Apple notarization, so operating-system security prompts may appear. Managed computers may require IT approval. The packaged apps passed grading, export, and restart tests on native Apple Silicon, Intel Mac, and Windows build runners.
 
 This repository contains downloads and instructions only. It does not contain the application's source repository, development history, credentials, or user databases.
