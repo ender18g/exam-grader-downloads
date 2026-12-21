@@ -6,9 +6,9 @@ Download a self-contained app for grading PDF exams, managing rubrics, adding an
 
 Choose the installer for your computer:
 
-- **Apple Silicon Mac (M1 and newer):** `ExamGrader-1.1.1-mac-arm64.dmg`
-- **Intel Mac:** `ExamGrader-1.1.1-mac-x64.dmg`
-- **Windows, 64-bit Intel/AMD:** `ExamGrader-1.1.1-Windows-Setup-x64.exe`
+- **Apple Silicon Mac (M1 and newer):** the file ending in `-mac-arm64.dmg`
+- **Intel Mac:** the file ending in `-mac-x64.dmg`
+- **Windows, 64-bit Intel/AMD:** the file ending in `-Windows-Setup-x64.exe`
 
 Mac apps require macOS 13 or newer. Open the DMG and drag ExamGrader into Applications. On Windows, run the Setup executable.
 
